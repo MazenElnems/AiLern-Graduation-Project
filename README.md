@@ -14,7 +14,10 @@ AiLern is an AI-powered Learning Management System (LMS) designed to streamline 
 
 # 🎥 System Demo
 
-[▶️ Watch the Full System Demo](https://drive.google.com/file/d/144VyQnFDmcfIyf1TwYIiitsO8rwgpsz0/view?usp=drive_link)
+Experience the complete AiLern platform in action—from course management and student workflows to AI-powered question generation and criteria-based grading. This walkthrough showcases the core features and demonstrates how the different system components work together to deliver an intelligent learning experience.
+
+[▶️ Demo Video](https://drive.google.com/file/d/144VyQnFDmcfIyf1TwYIiitsO8rwgpsz0/view?usp=drive_link)
+
 ---
 
 # ✨ Key Features
@@ -211,22 +214,17 @@ Instead of accessing application data directly, the LLM receives structured cont
 
 ## 🔷 Backend
 
-> Repository Link
-
-[Backend Repo](https://github.com/MazenElnems/AiLern)
+> [Repository Link](https://github.com/MazenElnems/AiLern)
 
 ---
 
 ## ⚛️ Frontend
 
-> Repository Link
-
-[Frontend Repo](https://github.com/mfekry-alt/Ailern)
+> [Repository Link](https://github.com/mfekry-alt/Ailern)
 
 ---
 
 ## 🤖 RAG Service
 
-> Repository Link
+> [Repository Link](https://github.com/Omarkhattab146/RAG_Based_AI_Monitor)
 
-[RAG Service Repo](https://github.com/Omarkhattab146/Mini-rag-learning/blob/Agentic_GPT)
